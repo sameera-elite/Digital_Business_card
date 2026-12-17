@@ -3,7 +3,7 @@
 A simple and clean digital business card built using **HTML5** and **CSS3** as part of my Full Stack Development learning journey and **#100DaysOfCode** challenge (Scrimba – *03. Build a Business Card*).
 
 ## Live Demo
-- **Live Site:** 
+- **Live Site:** https://6b23f77f3cc7bf3104c48297--sameera-business-card.netlify.app
 
 ## What I Practiced & Learned
 - **Semantic Structure:** Organized the page cleanly inside the `html`, `head`, and `body` elements with a centered `.card` container.
