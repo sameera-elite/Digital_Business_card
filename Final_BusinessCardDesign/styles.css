@@ -1,0 +1,41 @@
+body{
+    margin:40px;
+    background:#e5e5e5;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.card{
+    width:400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    background:#0b2239 ;
+    color: #f7f6f2;
+    border-radius: 12px;
+    padding: 25px;
+    border-bottom: 8px solid #c5a059;
+
+}
+.avatar{
+    width:140px;
+    height:150px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    border-bottom: 3px solid #c5a059;
+}
+h3{
+    margin: 0;
+    font-size: 20px;
+}
+.role{
+    margin: 8px 0;
+    font-size:17px ;
+    color:#c5a059;
+}
+.location{
+    margin:0;
+    font-size: 14px;
+    color: #d8dee6;
+}
